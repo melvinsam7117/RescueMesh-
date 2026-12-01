@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rescue Mesh — Multi-Disaster Assessment &amp; Emergency Coordination</title>
+    <meta name="description" content="AI-Powered Multi-Disaster Assessment, Emergency Rescue and Hospital Coordination Platform" />
+    <meta property="og:title" content="Rescue Mesh — Multi-Disaster Assessment &amp; Emergency Coordination" />
+    <meta property="og:description" content="AI-Powered Multi-Disaster Assessment, Emergency Rescue and Hospital Coordination Platform" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var t = localStorage.getItem('rescue_mesh_theme');
+        if (t === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#F8F9FA] text-zinc-900 dark:bg-[#0C0D10] dark:text-zinc-100 antialiased selection:bg-zinc-900/15 dark:selection:bg-zinc-100/20">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Rescue Mesh",
+  "description": "AI-Powered Multi-Disaster Assessment, Emergency Rescue and Hospital Coordination Platform",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
